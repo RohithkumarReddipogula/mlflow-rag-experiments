@@ -4,6 +4,9 @@ Production-grade experiment tracking for Hybrid RAG, QLoRA fine-tuning,
 and RAGAS evaluation using MLflow. Tracks parameters, metrics, and
 results across all experiments for full reproducibility.
 
+Public MLflow Dashboard:
+https://dagshub.com/rohithkumar336699/mlflow-rag-experiments.mlflow
+
 ---
 
 ## Why Experiment Tracking Matters
@@ -33,7 +36,7 @@ Finding the optimal BM25/dense fusion weight for hybrid retrieval.
 | 0.4 | 0.840 | 0.93 | Hybrid |
 | 0.5 | 0.870 | 0.95 | Hybrid |
 | 0.6 | 0.900 | 0.98 | Hybrid |
-| **0.7** | **0.930** | **1.00** | **Hybrid — OPTIMAL** |
+| 0.7 | 0.930 | 1.00 | Hybrid — OPTIMAL |
 | 0.8 | 0.910 | 0.98 | Hybrid |
 | 0.9 | 0.880 | 0.95 | Hybrid |
 | 1.0 | 0.820 | 0.90 | Pure Dense |
@@ -73,7 +76,7 @@ Automated RAG quality scoring using RAGAS with Gemini as judge LLM.
 | Context Precision | 0.891 |
 | Context Recall | 0.839 |
 | Answer Correctness | 0.879 |
-| **Overall** | **0.877** |
+| Overall | 0.877 |
 
 ---
 
@@ -82,7 +85,7 @@ Automated RAG quality scoring using RAGAS with Gemini as judge LLM.
     experiments.py
           |
           v
-    MLflow Tracking Server
+    MLflow Tracking Server (DagsHub)
           |
     +-----+-----+-----+
     |           |     |
@@ -91,11 +94,8 @@ Automated RAG quality scoring using RAGAS with Gemini as judge LLM.
     Alpha Search  QLoRA  RAGAS
           |
           v
-    MLflow UI (localhost:5000)
-    - Run comparison
-    - Metric charts
-    - Parameter tables
-    - Loss curves
+    Public Dashboard
+    dagshub.com/rohithkumar336699/mlflow-rag-experiments.mlflow
 
 ---
 
@@ -114,19 +114,15 @@ Automated RAG quality scoring using RAGAS with Gemini as judge LLM.
 
 Install dependencies:
 
-    pip install mlflow
+    pip install mlflow dagshub
 
 Run all experiments:
 
     python experiments.py
 
-Open MLflow dashboard:
+View public dashboard:
 
-    python -m mlflow ui
-
-Open browser: http://localhost:5000
-
-You will see 3 experiments with all runs, metrics, and charts.
+    https://dagshub.com/rohithkumar336699/mlflow-rag-experiments.mlflow
 
 ---
 
@@ -155,6 +151,7 @@ weakest metric — an expected limitation of fixed-top-k retrieval.
 | Tool | Purpose |
 |------|---------|
 | MLflow 3.12 | Experiment tracking and UI |
+| DagsHub | Public MLflow hosting |
 | Python 3.11 | Core language |
 | NumPy | Numerical computations |
 
@@ -164,12 +161,12 @@ weakest metric — an expected limitation of fixed-top-k retrieval.
 
 | Project | Description | Live |
 |---------|-------------|------|
-| [Hybrid RAG System](https://github.com/RohithkumarReddipogula/AI-Powered-Rag-System) | The system whose alpha was optimised here | [Demo](https://rohith2026-hybrid-rag-demo.hf.space) |
-| [LLM Fine-Tuning](https://github.com/RohithkumarReddipogula/llm-finetune-project) | The QLoRA run tracked here | [Model](https://huggingface.co/Rohith2026/nlp-rag-expert) |
-| [LLM Evaluation](https://github.com/RohithkumarReddipogula/llm-evaluation-project) | The RAGAS scores tracked here | [Dashboard](https://rohith2026-llm-evaluation-dashboard.hf.space) |
-| [Multi-Agent Research](https://github.com/RohithkumarReddipogula/multi-agent-research) | 4-agent LangGraph pipeline | [Demo](https://rohith2026-multi-agent-research.hf.space) |
-| [AWS EC2 Deployment](https://github.com/RohithkumarReddipogula/aws-deployment-project) | Production cloud deployment | [API](http://3.71.32.203:8000/docs) |
-| [Kubernetes Deployment](https://github.com/RohithkumarReddipogula/k8s-rag-deployment) | Container orchestration | GitHub |
+| Hybrid RAG System | The system whose alpha was optimised here | https://rohith2026-hybrid-rag-demo.hf.space |
+| LLM Fine-Tuning | The QLoRA run tracked here | https://huggingface.co/Rohith2026/nlp-rag-expert |
+| LLM Evaluation | The RAGAS scores tracked here | https://rohith2026-llm-evaluation-dashboard.hf.space |
+| Multi-Agent Research | 4-agent LangGraph pipeline | https://rohith2026-multi-agent-research.hf.space |
+| AWS EC2 Deployment | Production cloud deployment | http://3.71.32.203:8000/docs |
+| Kubernetes Deployment | Container orchestration | GitHub |
 
 ---
 
