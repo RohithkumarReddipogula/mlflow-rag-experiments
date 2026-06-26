@@ -163,7 +163,7 @@ weakest metric — an expected limitation of fixed-top-k retrieval.
 |---------|-------------|------|
 | Hybrid RAG System | The system whose alpha was optimised here | https://rohith2026-hybrid-rag-demo.hf.space |
 | LLM Fine-Tuning | The QLoRA run tracked here | https://huggingface.co/Rohith2026/nlp-rag-expert |
-| LLM Evaluation | The RAGAS scores tracked here | https://rohith2026-llm-evaluation-dashboard.hf.space |
+| LLM Evaluation | The RAGAS scores tracked here | https://huggingface.co/spaces/ROHITHKUMARREDDIOGULa/llm-evaluation-dashboard |
 | Multi-Agent Research | 4-agent LangGraph pipeline | https://rohith2026-multi-agent-research.hf.space |
 | AWS EC2 Deployment | Production cloud deployment | http://3.71.32.203:8000/docs |
 | Kubernetes Deployment | Container orchestration | GitHub |
